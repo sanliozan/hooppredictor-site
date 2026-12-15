@@ -1,38 +1,110 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Delete your data – HoopPredictor</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"></head><body>
+<title>Request deletion of your data – HoopPredictor</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png">
+<style>.lang{display:none}.lang.on{display:block}.langbar{display:flex;gap:8px;align-items:center;margin:8px 0 16px;flex-wrap:wrap}.langbar select{padding:6px 8px;border-radius:8px}</style>
+</head><body>
 <header><img src="icon.png" alt=""><a href="/">HoopPredictor</a></header>
-<nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete.html">Delete your data</a><a href="mailto:hooppredictor.app@gmail.com">Support</a></nav>
+<nav class="lang nav-lang" data-lang="en"><a href="privacy.html?lang=en">Privacy Policy</a><a href="terms.html?lang=en">Terms of Use</a><a href="delete.html?lang=en">Delete your data</a><a href="mailto:hooppredictor.app@gmail.com">Support</a></nav>
+<nav class="lang nav-lang" data-lang="tr"><a href="privacy.html?lang=tr">Gizlilik Politikası</a><a href="terms.html?lang=tr">Kullanım Koşulları</a><a href="delete.html?lang=tr">Verilerinizi silin</a><a href="mailto:hooppredictor.app@gmail.com">Destek</a></nav>
+<nav class="lang nav-lang" data-lang="es"><a href="privacy.html?lang=es">Política de privacidad</a><a href="terms.html?lang=es">Condiciones de uso</a><a href="delete.html?lang=es">Eliminar tus datos</a><a href="mailto:hooppredictor.app@gmail.com">Soporte</a></nav>
+<nav class="lang nav-lang" data-lang="pt"><a href="privacy.html?lang=pt">Política de Privacidade</a><a href="terms.html?lang=pt">Termos de Uso</a><a href="delete.html?lang=pt">Excluir seus dados</a><a href="mailto:hooppredictor.app@gmail.com">Suporte</a></nav>
+<nav class="lang nav-lang" data-lang="de"><a href="privacy.html?lang=de">Datenschutzerklärung</a><a href="terms.html?lang=de">Nutzungsbedingungen</a><a href="delete.html?lang=de">Daten löschen</a><a href="mailto:hooppredictor.app@gmail.com">Support</a></nav>
+<nav class="lang nav-lang" data-lang="it"><a href="privacy.html?lang=it">Informativa sulla privacy</a><a href="terms.html?lang=it">Termini di utilizzo</a><a href="delete.html?lang=it">Elimina i tuoi dati</a><a href="mailto:hooppredictor.app@gmail.com">Supporto</a></nav>
+<nav class="lang nav-lang" data-lang="fr"><a href="privacy.html?lang=fr">Politique de confidentialité</a><a href="terms.html?lang=fr">Conditions d'utilisation</a><a href="delete.html?lang=fr">Supprimer vos données</a><a href="mailto:hooppredictor.app@gmail.com">Assistance</a></nav>
+<nav class="lang nav-lang" data-lang="el"><a href="privacy.html?lang=el">Πολιτική απορρήτου</a><a href="terms.html?lang=el">Όροι χρήσης</a><a href="delete.html?lang=el">Διαγραφή δεδομένων</a><a href="mailto:hooppredictor.app@gmail.com">Υποστήριξη</a></nav>
+<nav class="lang nav-lang" data-lang="sr"><a href="privacy.html?lang=sr">Politika privatnosti</a><a href="terms.html?lang=sr">Uslovi korišćenja</a><a href="delete.html?lang=sr">Brisanje podataka</a><a href="mailto:hooppredictor.app@gmail.com">Podrška</a></nav>
+<div class="langbar"><span>🌐</span><select id="langsel" onchange="setLang(this.value)"><option value="en">English</option><option value="tr">Türkçe</option><option value="es">Español</option><option value="pt">Português (Brasil)</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="fr">Français</option><option value="el">Ελληνικά</option><option value="sr">Srpski</option></select></div>
 
-<h1>Request deletion of your data</h1>
-<p class="muted">HoopPredictor (Android app by Ozan Şanlı) · <a href="#tr">Türkçe sürüm aşağıda</a></p>
-
+<section class="lang" data-lang="en"><h1>Request deletion of your data</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
 <h2>What data we hold</h2>
 <p>HoopPredictor does not ask for your name, e-mail or password. When you open the app an <strong>anonymous user ID</strong> is created. Linked to that ID we store: predictions you unlocked (match ID and date), the number of rewarded ads watched per day, your Premium subscription status and expiry date, app language and platform. Nothing else.</p>
-
 <h2>How to request deletion</h2>
-<ol>
-  <li>Open the app → <strong>Profile</strong> tab. Note the short <strong>User ID</strong> shown there (or take a screenshot of the Profile screen).</li>
-  <li>Send an e-mail to <a href="mailto:hooppredictor.app@gmail.com?subject=Delete%20my%20data">hooppredictor.app@gmail.com</a> with the subject <em>"Delete my data"</em> and include that User ID.</li>
-  <li>We delete all records linked to the ID within <strong>30 days</strong> and confirm by e-mail.</li>
-</ol>
-<p>If you uninstall the app without e-mailing us, the anonymous ID can no longer be linked to you; the remaining records are deleted automatically after 24 months of inactivity.</p>
-
+<ol><li>Open the app → <strong>Profile</strong> tab. Note the short <strong>User ID</strong> shown there (or take a screenshot).</li><li>Send an e-mail to <a href="mailto:hooppredictor.app@gmail.com?subject=Delete%20my%20data">hooppredictor.app@gmail.com</a> with the subject <em>"Delete my data"</em> and include that User ID.</li><li>We delete all records linked to the ID within <strong>30 days</strong> and confirm by e-mail.</li></ol><p>If you uninstall the app without e-mailing us, the anonymous ID can no longer be linked to you; the remaining records are deleted automatically after 24 months of inactivity.</p>
 <h2>What is deleted and what is kept</h2>
 <p><strong>Deleted:</strong> your anonymous user record, unlock history and ad-unlock counters. <strong>Kept:</strong> aggregated, non-identifying statistics (e.g. daily prediction accuracy) that contain no user data, and purchase records held by Google Play, which are governed by Google's own policies and cannot be deleted by us. An active subscription must be cancelled in Google Play separately.</p>
-
-<hr id="tr">
-<h1>Verilerinizin silinmesini isteyin</h1>
+</section>
+<section class="lang" data-lang="tr"><h1>Verilerinizin silinmesini isteyin</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
 <h2>Hangi verileri tutuyoruz</h2>
-<p>HoopPredictor ad, e-posta veya şifre istemez. Uygulamayı açtığınızda <strong>anonim bir kullanıcı kimliği</strong> oluşturulur. Bu kimliğe bağlı olarak: açtığınız tahminler (maç kimliği ve tarih), günlük izlenen ödüllü reklam sayısı, Premium abonelik durumu ve bitiş tarihi, uygulama dili ve platform saklanır. Başka bir şey saklanmaz.</p>
+<p>HoopPredictor ad, e-posta veya şifre istemez. Uygulamayı açtığınızda <strong>anonim bir kullanıcı kimliği</strong> oluşturulur. Bu kimliğe bağlı olarak şunlar saklanır: açtığınız tahminler (maç kimliği ve tarih), günlük izlenen ödüllü reklam sayısı, Premium abonelik durumu ve bitiş tarihi, uygulama dili ve platform. Başka bir şey saklanmaz.</p>
 <h2>Nasıl talep edilir</h2>
-<ol>
-  <li>Uygulamada <strong>Profil</strong> sekmesini açın; oradaki kısa <strong>Kullanıcı Kimliği</strong>'ni not edin (veya ekran görüntüsü alın).</li>
-  <li><a href="mailto:hooppredictor.app@gmail.com?subject=Verilerimi%20sil">hooppredictor.app@gmail.com</a> adresine konusu <em>"Verilerimi sil"</em> olan bir e-posta gönderin ve bu kimliği ekleyin.</li>
-  <li>Kimliğe bağlı tüm kayıtları <strong>30 gün</strong> içinde siler ve e-postayla onaylarız.</li>
-</ol>
-<p>E-posta göndermeden uygulamayı kaldırırsanız anonim kimlik artık sizinle ilişkilendirilemez; kalan kayıtlar 24 ay hareketsizlikten sonra otomatik silinir.</p>
+<ol><li>Uygulamada <strong>Profil</strong> sekmesini açın; oradaki kısa <strong>Kullanıcı kimliği</strong>'ni not edin (veya ekran görüntüsü alın).</li><li><a href="mailto:hooppredictor.app@gmail.com?subject=Verilerimi%20sil">hooppredictor.app@gmail.com</a> adresine konusu <em>"Verilerimi sil"</em> olan bir e-posta gönderin ve bu kimliği ekleyin.</li><li>Kimliğe bağlı tüm kayıtları <strong>30 gün</strong> içinde siler ve e-postayla onaylarız.</li></ol><p>E-posta göndermeden uygulamayı kaldırırsanız anonim kimlik artık sizinle ilişkilendirilemez; kalan kayıtlar 24 ay hareketsizlikten sonra otomatik silinir.</p>
 <h2>Ne silinir, ne kalır</h2>
 <p><strong>Silinir:</strong> anonim kullanıcı kaydınız, açma geçmişi ve reklam sayaçları. <strong>Kalır:</strong> kullanıcı verisi içermeyen toplu istatistikler (ör. günlük tahmin isabeti) ve Google Play'in kendi politikalarına tabi olan, bizim silemeyeceğimiz satın alma kayıtları. Aktif bir abonelik Google Play'den ayrıca iptal edilmelidir.</p>
+</section>
+<section class="lang" data-lang="es"><h1>Solicitar la eliminación de tus datos</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
+<h2>Qué datos guardamos</h2>
+<p>HoopPredictor no pide tu nombre, correo ni contraseña. Al abrir la app se crea un <strong>ID de usuario anónimo</strong>. Vinculados a ese ID guardamos: las predicciones desbloqueadas (ID del partido y fecha), el número de anuncios con recompensa vistos por día, el estado y la fecha de vencimiento de tu suscripción Premium, el idioma de la app y la plataforma. Nada más.</p>
+<h2>Cómo solicitar la eliminación</h2>
+<ol><li>Abre la app → pestaña <strong>Perfil</strong>. Anota el <strong>ID de usuario</strong> corto que aparece allí (o haz una captura).</li><li>Envía un correo a <a href="mailto:hooppredictor.app@gmail.com?subject=Eliminar%20mis%20datos">hooppredictor.app@gmail.com</a> con el asunto <em>«Eliminar mis datos»</em> e incluye ese ID.</li><li>Eliminamos todos los registros vinculados al ID en un plazo de <strong>30 días</strong> y lo confirmamos por correo.</li></ol><p>Si desinstalas la app sin escribirnos, el ID anónimo ya no puede vincularse a ti; los registros restantes se eliminan automáticamente tras 24 meses de inactividad.</p>
+<h2>Qué se elimina y qué se conserva</h2>
+<p><strong>Se elimina:</strong> tu registro de usuario anónimo, el historial de desbloqueos y los contadores de anuncios. <strong>Se conserva:</strong> estadísticas agregadas y no identificativas (p. ej., precisión diaria de las predicciones) sin datos de usuario, y los registros de compra de Google Play, que se rigen por las políticas de Google y no podemos eliminar. Una suscripción activa debe cancelarse por separado en Google Play.</p>
+</section>
+<section class="lang" data-lang="pt"><h1>Solicitar a exclusão dos seus dados</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
+<h2>Quais dados guardamos</h2>
+<p>O HoopPredictor não pede seu nome, e-mail ou senha. Ao abrir o app, um <strong>ID de usuário anônimo</strong> é criado. Vinculados a esse ID guardamos: previsões desbloqueadas (ID do jogo e data), número de anúncios premiados assistidos por dia, status e data de vencimento da assinatura Premium, idioma do app e plataforma. Nada mais.</p>
+<h2>Como solicitar a exclusão</h2>
+<ol><li>Abra o app → aba <strong>Perfil</strong>. Anote o <strong>ID do usuário</strong> curto exibido ali (ou tire uma captura de tela).</li><li>Envie um e-mail para <a href="mailto:hooppredictor.app@gmail.com?subject=Excluir%20meus%20dados">hooppredictor.app@gmail.com</a> com o assunto <em>"Excluir meus dados"</em> e inclua esse ID.</li><li>Excluímos todos os registros vinculados ao ID em até <strong>30 dias</strong> e confirmamos por e-mail.</li></ol><p>Se você desinstalar o app sem nos escrever, o ID anônimo não poderá mais ser vinculado a você; os registros restantes são excluídos automaticamente após 24 meses de inatividade.</p>
+<h2>O que é excluído e o que é mantido</h2>
+<p><strong>Excluído:</strong> seu registro de usuário anônimo, histórico de desbloqueios e contadores de anúncios. <strong>Mantido:</strong> estatísticas agregadas e não identificáveis (por exemplo, precisão diária das previsões) sem dados de usuário, e registros de compra mantidos pelo Google Play, que seguem as políticas do Google e não podem ser excluídos por nós. Uma assinatura ativa deve ser cancelada separadamente no Google Play.</p>
+</section>
+<section class="lang" data-lang="de"><h1>Löschung Ihrer Daten beantragen</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
+<h2>Welche Daten wir speichern</h2>
+<p>HoopPredictor fragt weder Namen, E-Mail noch Passwort ab. Beim Öffnen der App wird eine <strong>anonyme Nutzer-ID</strong> erstellt. Mit dieser ID speichern wir: freigeschaltete Prognosen (Spiel-ID und Datum), Anzahl der pro Tag angesehenen Werbevideos, Status und Ablaufdatum Ihres Premium-Abos, App-Sprache und Plattform. Sonst nichts.</p>
+<h2>So beantragen Sie die Löschung</h2>
+<ol><li>App öffnen → Tab <strong>Profil</strong>. Notieren Sie die dort angezeigte kurze <strong>Nutzer-ID</strong> (oder machen Sie einen Screenshot).</li><li>Senden Sie eine E-Mail an <a href="mailto:hooppredictor.app@gmail.com?subject=Meine%20Daten%20löschen">hooppredictor.app@gmail.com</a> mit dem Betreff <em>„Meine Daten löschen“</em> und geben Sie die Nutzer-ID an.</li><li>Wir löschen alle mit der ID verknüpften Daten innerhalb von <strong>30 Tagen</strong> und bestätigen per E-Mail.</li></ol><p>Wenn Sie die App deinstallieren, ohne uns zu schreiben, kann die anonyme ID nicht mehr Ihnen zugeordnet werden; die verbleibenden Daten werden nach 24 Monaten Inaktivität automatisch gelöscht.</p>
+<h2>Was gelöscht wird und was bleibt</h2>
+<p><strong>Gelöscht:</strong> Ihr anonymer Nutzerdatensatz, Freischaltungsverlauf und Werbezähler. <strong>Bleibt:</strong> aggregierte, nicht identifizierende Statistiken (z. B. tägliche Trefferquote) ohne Nutzerdaten sowie Kaufdaten bei Google Play, die den Richtlinien von Google unterliegen und von uns nicht gelöscht werden können. Ein aktives Abo muss separat in Google Play gekündigt werden.</p>
+</section>
+<section class="lang" data-lang="it"><h1>Richiedi l'eliminazione dei tuoi dati</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
+<h2>Quali dati conserviamo</h2>
+<p>HoopPredictor non chiede nome, e-mail o password. All'apertura dell'app viene creato un <strong>ID utente anonimo</strong>. Collegati a tale ID conserviamo: previsioni sbloccate (ID partita e data), numero di annunci con premio visti al giorno, stato e scadenza dell'abbonamento Premium, lingua dell'app e piattaforma. Nient'altro.</p>
+<h2>Come richiedere l'eliminazione</h2>
+<ol><li>Apri l'app → scheda <strong>Profilo</strong>. Annota l'<strong>ID utente</strong> breve mostrato lì (o fai uno screenshot).</li><li>Invia un'e-mail a <a href="mailto:hooppredictor.app@gmail.com?subject=Elimina%20i%20miei%20dati">hooppredictor.app@gmail.com</a> con oggetto <em>"Elimina i miei dati"</em> indicando quell'ID.</li><li>Eliminiamo tutti i record collegati all'ID entro <strong>30 giorni</strong> e confermiamo via e-mail.</li></ol><p>Se disinstalli l'app senza scriverci, l'ID anonimo non può più essere collegato a te; i record rimanenti vengono eliminati automaticamente dopo 24 mesi di inattività.</p>
+<h2>Cosa viene eliminato e cosa resta</h2>
+<p><strong>Eliminato:</strong> il tuo record utente anonimo, la cronologia degli sblocchi e i contatori degli annunci. <strong>Conservato:</strong> statistiche aggregate e non identificative (es. accuratezza giornaliera delle previsioni) prive di dati utente, e i record di acquisto detenuti da Google Play, regolati dalle politiche di Google e non eliminabili da noi. Un abbonamento attivo va disdetto separatamente in Google Play.</p>
+</section>
+<section class="lang" data-lang="fr"><h1>Demander la suppression de vos données</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
+<h2>Quelles données nous détenons</h2>
+<p>HoopPredictor ne demande ni nom, ni e-mail, ni mot de passe. À l'ouverture de l'app, un <strong>identifiant utilisateur anonyme</strong> est créé. Lié à cet identifiant, nous conservons : les prédictions débloquées (identifiant du match et date), le nombre de publicités récompensées vues par jour, l'état et la date d'expiration de votre abonnement Premium, la langue de l'app et la plateforme. Rien d'autre.</p>
+<h2>Comment demander la suppression</h2>
+<ol><li>Ouvrez l'app → onglet <strong>Profil</strong>. Notez l'<strong>identifiant utilisateur</strong> court affiché (ou faites une capture d'écran).</li><li>Envoyez un e-mail à <a href="mailto:hooppredictor.app@gmail.com?subject=Supprimer%20mes%20données">hooppredictor.app@gmail.com</a> avec l'objet <em>« Supprimer mes données »</em> en indiquant cet identifiant.</li><li>Nous supprimons tous les enregistrements liés à l'identifiant sous <strong>30 jours</strong> et confirmons par e-mail.</li></ol><p>Si vous désinstallez l'app sans nous écrire, l'identifiant anonyme ne peut plus vous être relié ; les enregistrements restants sont supprimés automatiquement après 24 mois d'inactivité.</p>
+<h2>Ce qui est supprimé et ce qui est conservé</h2>
+<p><strong>Supprimé :</strong> votre enregistrement utilisateur anonyme, l'historique des déblocages et les compteurs de publicités. <strong>Conservé :</strong> des statistiques agrégées et non identifiantes (p. ex. précision quotidienne des prédictions) sans données utilisateur, et les enregistrements d'achat détenus par Google Play, régis par les règles de Google et que nous ne pouvons pas supprimer. Un abonnement actif doit être résilié séparément dans Google Play.</p>
+</section>
+<section class="lang" data-lang="el"><h1>Αίτημα διαγραφής των δεδομένων σας</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
+<h2>Ποια δεδομένα διατηρούμε</h2>
+<p>Το HoopPredictor δεν ζητά όνομα, e-mail ή κωδικό. Με το άνοιγμα της εφαρμογής δημιουργείται ένα <strong>ανώνυμο αναγνωριστικό χρήστη</strong>. Συνδεδεμένα με αυτό αποθηκεύουμε: προβλέψεις που ξεκλειδώσατε (αναγνωριστικό αγώνα και ημερομηνία), αριθμό διαφημίσεων με επιβράβευση ανά ημέρα, κατάσταση και λήξη της συνδρομής Premium, γλώσσα εφαρμογής και πλατφόρμα. Τίποτα άλλο.</p>
+<h2>Πώς να ζητήσετε διαγραφή</h2>
+<ol><li>Ανοίξτε την εφαρμογή → καρτέλα <strong>Προφίλ</strong>. Σημειώστε το σύντομο <strong>αναγνωριστικό χρήστη</strong> (ή τραβήξτε στιγμιότυπο).</li><li>Στείλτε e-mail στο <a href="mailto:hooppredictor.app@gmail.com?subject=Διαγραφή%20των%20δεδομένων%20μου">hooppredictor.app@gmail.com</a> με θέμα <em>«Διαγραφή των δεδομένων μου»</em> και συμπεριλάβετε το αναγνωριστικό.</li><li>Διαγράφουμε όλες τις εγγραφές που συνδέονται με το αναγνωριστικό εντός <strong>30 ημερών</strong> και επιβεβαιώνουμε με e-mail.</li></ol><p>Αν απεγκαταστήσετε την εφαρμογή χωρίς να μας γράψετε, το ανώνυμο αναγνωριστικό δεν μπορεί πλέον να συνδεθεί με εσάς· οι υπόλοιπες εγγραφές διαγράφονται αυτόματα μετά από 24 μήνες αδράνειας.</p>
+<h2>Τι διαγράφεται και τι διατηρείται</h2>
+<p><strong>Διαγράφονται:</strong> η ανώνυμη εγγραφή χρήστη σας, το ιστορικό ξεκλειδωμάτων και οι μετρητές διαφημίσεων. <strong>Διατηρούνται:</strong> συγκεντρωτικά, μη ταυτοποιήσιμα στατιστικά (π.χ. ημερήσια ακρίβεια προβλέψεων) χωρίς δεδομένα χρήστη, και τα αρχεία αγορών που τηρεί το Google Play, τα οποία διέπονται από τις πολιτικές της Google και δεν μπορούμε να διαγράψουμε. Μια ενεργή συνδρομή πρέπει να ακυρωθεί ξεχωριστά στο Google Play.</p>
+</section>
+<section class="lang" data-lang="sr"><h1>Zahtev za brisanje vaših podataka</h1><p class="muted">HoopPredictor · Ozan Şanlı</p>
+<h2>Koje podatke čuvamo</h2>
+<p>HoopPredictor ne traži ime, e-mail ni lozinku. Kada otvorite aplikaciju, kreira se <strong>anonimni ID korisnika</strong>. Povezano sa tim ID-om čuvamo: otključane prognoze (ID utakmice i datum), broj pogledanih nagradnih reklama po danu, status i datum isteka Premium pretplate, jezik aplikacije i platformu. Ništa drugo.</p>
+<h2>Kako zatražiti brisanje</h2>
+<ol><li>Otvorite aplikaciju → kartica <strong>Profil</strong>. Zabeležite kratki <strong>ID korisnika</strong> koji je tamo prikazan (ili napravite snimak ekrana).</li><li>Pošaljite e-mail na <a href="mailto:hooppredictor.app@gmail.com?subject=Obriši%20moje%20podatke">hooppredictor.app@gmail.com</a> sa naslovom <em>„Obriši moje podatke“</em> i navedite taj ID.</li><li>Brišemo sve zapise povezane sa ID-om u roku od <strong>30 dana</strong> i potvrđujemo e-mailom.</li></ol><p>Ako deinstalirate aplikaciju a ne pišete nam, anonimni ID se više ne može povezati sa vama; preostali zapisi se automatski brišu nakon 24 meseca neaktivnosti.</p>
+<h2>Šta se briše, a šta ostaje</h2>
+<p><strong>Briše se:</strong> vaš anonimni korisnički zapis, istorija otključavanja i brojači reklama. <strong>Ostaje:</strong> zbirna, neidentifikujuća statistika (npr. dnevna tačnost prognoza) bez korisničkih podataka, kao i zapisi o kupovinama kod Google Play-a, koji podležu Google-ovim pravilima i koje mi ne možemo obrisati. Aktivna pretplata mora se posebno otkazati u Google Play-u.</p>
+</section>
+<footer>© 2026 HoopPredictor · hooppredictor.app@gmail.com</footer>
 
-<footer><p>© 2026 HoopPredictor · <a href="mailto:hooppredictor.app@gmail.com">hooppredictor.app@gmail.com</a></p></footer>
+<script>
+(function(){
+  var langs=["en", "tr", "es", "pt", "de", "it", "fr", "el", "sr"];
+  function pick(){
+    var q=new URLSearchParams(location.search).get('lang');
+    if(q&&langs.indexOf(q)>=0) return q;
+    var nav=(navigator.languages||[navigator.language||'en']).map(function(l){return l.toLowerCase().split('-')[0]});
+    for(var i=0;i<nav.length;i++){ if(langs.indexOf(nav[i])>=0) return nav[i]; }
+    return 'en';
+  }
+  window.setLang=function(l){
+    document.querySelectorAll('.lang').forEach(function(e){e.classList.toggle('on',e.dataset.lang===l)});
+    document.querySelectorAll('.nav-lang').forEach(function(e){e.classList.toggle('on',e.dataset.lang===l)});
+    document.documentElement.lang=l; document.getElementById('langsel').value=l;
+    try{history.replaceState(null,'',location.pathname+'?lang='+l);}catch(e){}
+  };
+  setLang(pick());
+})();
+</script>
 </body></html>
