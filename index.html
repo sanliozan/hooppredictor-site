@@ -1,15 +1,68 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HoopPredictor – Daily basketball predictions</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.png"><style>.btn{display:inline-block;background:#E8731A;color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:8px}</style></head><body>
-<header><img src="icon.png" alt=""><a href="/">HoopPredictor</a></header>
-<nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:hooppredictor.app@gmail.com">Support</a></nav>
-<h1>Daily basketball predictions, honestly measured.</h1>
-<p>HoopPredictor is a mobile app that publishes daily statistical predictions for basketball games in 24 leagues: first-half and full-time total points and win probability. Every past prediction stays visible, so you can check the record yourself.</p>
-<p class="box"><strong>Backtested on 3 seasons and 12,600 games:</strong> when the model said 80%, it hit 81%.</p>
-<p>HoopPredictor provides statistical analysis for information purposes only. It is not a betting service, does not accept wagers and does not guarantee results. 18+.</p>
-<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.hooppredictor.hooppredictor">Get it on Google Play</a></p>
-<p>Follow us: <a href="https://www.instagram.com/hooppredictor.app">Instagram</a></p>
-<div class="lang"><h2>Türkçe</h2>
-<p>HoopPredictor, 24 ligdeki basketbol maçları için her gün istatistiksel tahminler (ilk yarı ve maç sonu toplam sayı, galibiyet olasılığı) yayınlayan bir mobil uygulamadır. Geçmiş tahminlerin tamamı görünür kalır; karneyi kendin kontrol edebilirsin.</p>
-<p>Yalnızca bilgi amaçlı istatistiksel analiz sunar; bahis hizmeti değildir, bahis kabul etmez ve sonuç garantisi vermez. 18+.</p>
-<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.hooppredictor.hooppredictor">Google Play'den indirin</a></p></div>
-<footer>© 2026 HoopPredictor · hooppredictor.app@gmail.com</footer></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var p=new URLSearchParams(location.search),l=p.get("lang");p.delete("lang");var q=p.toString();
+if(l==="tr"||(l!=="en"&&(navigator.language||"").toLowerCase().indexOf("tr")===0))location.replace("/tr/"+(q?"?"+q:"")+location.hash)})()</script>
+<title>HoopPredictor – Daily basketball predictions</title>
+<meta name="description" content="Daily statistical basketball predictions for 24 leagues: win probability and point totals. 18+.">
+<meta name="theme-color" content="#0B1B2B">
+<link rel="canonical" href="https://hooppredictor.com/">
+<link rel="alternate" hreflang="en" href="https://hooppredictor.com/"><link rel="alternate" hreflang="tr" href="https://hooppredictor.com/tr/"><link rel="alternate" hreflang="x-default" href="https://hooppredictor.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="HoopPredictor">
+<meta property="og:title" content="HoopPredictor – Daily basketball predictions"><meta property="og:description" content="Daily statistical basketball predictions for 24 leagues: win probability and point totals. 18+.">
+<meta property="og:url" content="https://hooppredictor.com/"><meta property="og:image" content="https://hooppredictor.com/og-en.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/style.css"><link rel="icon" href="/icon.png">
+<style>
+[hidden]{display:none!important}
+.top{display:flex;justify-content:space-between;align-items:center}.top header{margin:0}.sw{white-space:nowrap}
+@media(max-width:360px){.top header{gap:8px}.top header img{width:34px;height:34px}.top header a{font-size:17px}.sw a{padding:4px 8px}}
+.sw a{display:inline-block;border:1px solid #ccc;border-radius:6px;padding:5px 11px;margin-left:4px;text-decoration:none;color:#0B1B2B;font-weight:600;font-size:14px}
+.sw a[aria-current]{background:#0B1B2B;border-color:#0B1B2B;color:#fff}
+nav a{color:#B45309;white-space:nowrap;display:inline-block}
+.hero{background:#0B1B2B;color:#fff;border-radius:18px;padding:28px 24px;margin:18px 0;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.hero>div{flex:1 1 300px}.hero h1{font-size:clamp(28px,7vw,40px);line-height:1.15;margin:0 0 12px}
+.hero p{margin:0 0 18px;color:#dbe3ea}.hero .small{font-size:13px;margin:14px 0 0;color:#aebccb}
+.hero img{width:100%;max-width:250px;height:auto;margin:0 auto;border-radius:18px;display:block}
+.btn{display:inline-block;background:#E8731A;color:#0B1B2B;text-decoration:none;font-weight:700;padding:13px 22px;border-radius:8px}
+.box h2{margin:0 0 6px}.box p{margin:0 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.card{border:1px solid #e8e8e8;border-radius:12px;padding:4px 16px}.card h3{font-size:16px;color:#B45309}.card ul{padding-left:18px}
+.chips span{display:inline-block;background:#FFF3EA;border-radius:20px;padding:5px 12px;margin:0 6px 8px 0;font-size:14px}
+.group{font-size:13px;font-weight:700;color:#666;margin:12px 0 6px}
+.results{text-align:center}.results img{width:100%;max-width:420px;height:auto;border-radius:14px}
+details{border-bottom:1px solid #eee;padding:10px 0}summary{font-weight:600;cursor:pointer}
+.end{text-align:center;margin:36px 0 20px}.end a:not(.btn){color:#B45309}
+footer a{color:inherit}
+</style></head><body>
+<div class="top"><header><img src="/icon.png" alt=""><a href="/">HoopPredictor</a></header>
+<div class="sw"><a href="/?lang=en" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a><a href="/tr/" lang="tr" hreflang="tr" aria-label="Türkçe">TR</a></div></div>
+<main>
+<section class="hero"><div><h1>Daily basketball predictions</h1><p>Which team is more likely to win, and how many points to expect? 24 leagues, including the NBA and EuroLeague.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.hooppredictor.hooppredictor">Get it on Google Play</a><p class="small">Android · Free to download · 18+ · Not a betting app</p></div>
+<div><img src="/ekran-en.jpg" width="430" height="835" alt="HoopPredictor app: the prediction of the day with its result"></div></section>
+<section class="box"><h2>What happens when the model says 80%?</h2><p>We tested it on <strong>12,600 games from three past seasons</strong>: outcomes given an 80% probability occurred <strong>about 80% of the time</strong>.</p><p class="muted">Each game was predicted using only data from before it. The test covered 12 of the leagues, with about 9,500 predictions in the 80% group. Past results do not guarantee future ones.</p></section>
+<section class="results" hidden><h2>Latest prediction results</h2><p class="muted"></p><img width="1080" height="1350" alt=""></section>
+<h2>What is in each game analysis?</h2><div class="grid"><div class="card"><h3>Win probability</h3><p>The team the model favors and its chance of winning.</p></div><div class="card"><h3>1st half</h3><p>Expected combined points and a probability for each over/under value.</p></div><div class="card"><h3>Full game</h3><p>Expected combined points and a probability for each over/under value.</p></div></div>
+<h2>How does it work?</h2><ol><li>Predictions are prepared every day from team strength, recent form, days of rest and common opponents. They may be refreshed before tip-off.</li><li>Open a game and look at the numbers before tip-off.</li><li>After the game, the History tab shows which predictions were right and which were not. Predictions are not changed after a game starts.</li></ol>
+<h2>Free or Premium?</h2><div class="grid"><div class="card"><h3>Free</h3><ul><li>The prediction of the day</li><li>One more game analysis per rewarded ad, up to a daily limit</li><li>Predictions and results of finished games</li></ul></div><div class="card"><h3>Premium</h3><ul><li>Ad-free access to every game analysis in all 24 leagues</li><li>Weekly, monthly or yearly</li><li>3-day free trial on the yearly plan for eligible users</li></ul></div></div><p class="muted">The subscription renews automatically. A free trial becomes a paid subscription unless cancelled before it ends. Cancel anytime in Google Play.</p>
+<h2>24 leagues and competitions</h2><div class="group">United States</div><div class="chips"><span>NBA</span><span>WNBA</span><span>NBA G League</span><span>NCAA</span></div><div class="group">European competitions</div><div class="chips"><span>EuroLeague</span><span>EuroCup</span><span>Basketball Champions League</span><span>ABA League</span><span>Latvian–Estonian League</span></div><div class="group">National leagues</div><div class="chips"><span>Türkiye</span><span>Spain</span><span>Italy</span><span>France</span><span>Germany</span><span>Greece</span><span>Lithuania</span><span>Serbia</span><span>Israel</span><span>Poland</span></div><div class="group">Other leagues</div><div class="chips"><span>Australia</span><span>Japan</span><span>China</span><span>Brazil</span><span>Argentina</span></div>
+<h2>Frequently asked questions</h2><details><summary>Is this a betting app?</summary><p>No. It does not accept bets, give betting tips or link to betting sites. It shows statistics for information only.</p></details><details><summary>What does an 80% probability mean?</summary><p>In similar situations, the outcome is expected about 4 times out of 5. About 1 time out of 5 it does not happen.</p></details><details><summary>Are results guaranteed?</summary><p>No. A probability is not a certainty, and some predictions will be wrong.</p></details><details><summary>Which devices can I use?</summary><p>Android devices, through Google Play.</p></details><details><summary>Which languages does the app speak?</summary><p>English, Turkish, Spanish, Portuguese, German, Italian, French, Greek and Serbian.</p></details>
+<div class="end"><a class="btn" href="https://play.google.com/store/apps/details?id=com.hooppredictor.hooppredictor">Get it on Google Play</a><p><a href="https://www.instagram.com/hooppredictor.app">Follow us on Instagram</a></p></div>
+<p class="muted">HoopPredictor provides statistical analysis for information purposes only. It is not a betting service and does not guarantee results. 18+.</p>
+</main>
+<nav><a href="/privacy.html?lang=en">Privacy Policy</a><a href="/terms.html?lang=en">Terms of Use</a><a href="mailto:hooppredictor.app@gmail.com">Support</a></nav>
+<footer>© 2026 HoopPredictor · <a href="mailto:hooppredictor.app@gmail.com">hooppredictor.app@gmail.com</a></footer>
+<script>
+document.querySelectorAll(".sw a").forEach(function(a){var u=new URL(a.getAttribute("href"),location.origin);
+ new URLSearchParams(location.search).forEach(function(v,k){if(k!=="lang")u.searchParams.set(k,v)});a.href=u.pathname+u.search+location.hash});
+// en son paylaşılan sonuç kartı: Türkiye tarihine göre dünden geriye doğru ilk bulunan
+(function dene(g){ if(g>7) return;
+ var d=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date(Date.now()-g*864e5));
+ var u="https://avulbkkjatkzpnshkcaa.supabase.co/storage/v1/object/public/social/cards/"+d+"_sonuc.jpg", i=new Image();
+ i.onload=function(){var s=document.querySelector(".results"),
+   gun=new Date(d+"T12:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}),
+   not="Games of {d}. The card shows how many predictions rated 80% or higher were right.".replace("{d}",gun);
+  s.querySelector("p").textContent=not; var r=s.querySelector("img"); r.src=u; r.alt="Latest prediction results: "+gun; s.hidden=false};
+ i.onerror=function(){dene(g+1)}; i.src=u; })(1);
+</script>
+</body></html>
