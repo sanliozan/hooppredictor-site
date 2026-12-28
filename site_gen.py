@@ -402,6 +402,7 @@ SCRIPT = """
   setLang(pick());
 })();
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8238c190fc664da1a4c397dc23209f10"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>"""
 
 def nav_html(page):
