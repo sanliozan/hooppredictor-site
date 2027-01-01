@@ -85,6 +85,11 @@ a:focus-visible{outline:3px solid #F59A4A;outline-offset:2px}
     </div>
   </div>
 </section>
+<section id="d-kutu" hidden style="max-width:1200px;margin:0 auto;padding:0 24px 72px">
+  <h2 style="margin:0 0 6px;font-size:34px;line-height:1.2">Last 7 and 30 days</h2>
+  <p style="margin:0 0 22px;color:#aebccb">All predictions rated 80% or higher. Right and wrong ones are both counted.</p>
+  <div id="d-veri" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px"></div>
+</section>
 <div id="test" style="background:#152C47">
 <section style="max-width:1200px;margin:0 auto;padding:72px 24px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
   <div style="flex:1 1 380px;min-width:0">
@@ -225,6 +230,26 @@ function results(s){
       box.appendChild(r)})}
   if(s.tarih!==trDay(1))$("#r-baslik").textContent=TX.reslast;
   $("#r-kutu").hidden=false; return true}
+function periods(d){
+  if(!d)return;
+  var box=$("#d-veri"); box.textContent="";
+  var ilk30=d["30"]&&d["30"].ilk;
+  [["7",'Last 7 days'],["30",'Last 30 days']].forEach(function(p){
+    var v=d[p[0]]; if(!v)return;
+    var kinds=[["iy",TX.h1],["ms",TX.ft],["win",TX.win]].filter(function(k){return v.toplam[k[0]]&&v.toplam[k[0]][1]});
+    if(!kinds.length)return;
+    var k0=el("div","background:#0B1B2B;border:1px solid #2e4866;border-radius:18px;padding:24px");
+    var alt=v.mac_sayisi+' games';
+    if(p[0]==="30"&&v.ilk>trDay(30))alt+=" · "+'since '+new Date(ilk30+"T12:00:00Z").toLocaleDateString(TX.loc,{day:"numeric",month:"long",timeZone:"UTC"});
+    k0.appendChild(el("div","font-size:20px;font-weight:700",p[1]));
+    k0.appendChild(el("div","font-size:14px;color:#aebccb;margin-bottom:16px",alt));
+    var grid=el("div","display:grid;grid-template-columns:repeat("+kinds.length+",minmax(0,1fr));gap:8px");
+    kinds.forEach(function(k){var t=v.toplam[k[0]],c=el("div","text-align:center");
+      c.appendChild(el("div","font-size:clamp(22px,7vw,32px);font-weight:800;line-height:1.2",pct(Math.round(100*t[0]/t[1]))));
+      c.appendChild(el("div","font-size:14px",k[1]));
+      c.appendChild(el("div","font-size:12px;color:#aebccb",t[0]+" / "+t[1]));grid.appendChild(c)});
+    k0.appendChild(grid); box.appendChild(k0)});
+  $("#d-kutu").hidden=!box.childNodes.length}
 // veri dosyası yoksa: son paylaşılan sonuç kartı (görsel)
 function card(g){ if(g>7)return;
   var d=trDay(g), u=DEPO+"cards/"+d+"_sonuc.jpg", i=new Image();
@@ -233,7 +258,7 @@ function card(g){ if(g>7)return;
 var son=null;
 function load(){
   fetch(DEPO+"site/ozet.json?v="+Math.floor(Date.now()/3e5)).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(v){
-    son=v; pick(v.gunun); if(!results(v.sonuc))card(1)
+    son=v; pick(v.gunun); periods(v.donem); if(!results(v.sonuc))card(1)
   }).catch(function(){if(!son)card(1)})}
 load();
 // sekme açık kalırsa: geri dönünce tazele
